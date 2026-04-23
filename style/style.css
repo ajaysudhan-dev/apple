@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family: 'MyFont';
+    src: url('/font/sf-pro-text_bold.woff2') format('woff2');
+    src: url('/font/sf-pro-text-regular.woff') format('woff2');
+    font-weight: lighter;
+    font-style: normal;
+}
+.font-regular {
+    font-family: 'SFPro', sans-serif;
+    font-weight: 400;
+}
+
+.font-bold {
+    font-family: 'SFPro', sans-serif;
+    font-weight: 700;
+}
+body{
+    font-family: 'MyFont', sans-serif!important;
+}
+.header{
+        background-color: #f5f5f7;
+}
+.bg-iphone{
+    background-image: url(/image/iphone-family.jpg);
+    background-color: #f5f5f7;
+}
+
+.bg-macbook-neo{
+    background-image: url(/image/macbook-neo.jpg);
+    background-color: #f5f5f7;
+}
+.bg-mac-pro{
+    background-image: url(/image/macbook-pro.jpg);
+}
+.bg-airpods-3{
+    background-image: url(/image/airpodspro-3.jpg);
+}
+.bg-iwatch{
+    background-image: url(/image/iwatch.jpg);
+}
+.bg-ipad-pro{
+    background-image: url(/image/ipad-pro.jpg);
+}
+section {
+    width: 100%;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .bg-iphone {
+        background-size: cover;
+        background-position: top;
+        min-height: 80vh;
+        padding-top: 60px;
+    }
+    .bg-macbook-neo{
+         background-size: cover;
+        background-position: top;
+        min-height: 80vh;
+        padding-top: 60px;
+    }
+
+}
